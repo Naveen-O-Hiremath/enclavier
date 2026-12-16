@@ -17,15 +17,15 @@
   "dependencies": {
     "@enclavier/crypto": "*",
     "@enclavier/shared": "*",
-    "@fastify/helmet": "^13.0.1",
+    "@fastify/helmet": "^13.2.1",
     "@fastify/rate-limit": "^10.3.0",
-    "@node-saml/node-saml": "^5.1.0",
+    "@node-saml/node-saml": "^5.2.0",
     "@simplewebauthn/server": "^13.3.3",
-    "fastify": "^5.4.0",
-    "jose": "^6.0.11",
-    "nodemailer": "^10.0.12",
-    "openid-client": "^6.8.8",
-    "pg": "^8.16.0",
+    "fastify": "^5.12.9",
+    "jose": "^6.3.1",
+    "nodemailer": "^10.6.6",
+    "openid-client": "^6.9.1",
+    "pg": "^8.23.1",
     "zod": "^3.25.0"
   },
   "devDependencies": {
@@ -33,7 +33,7 @@
     "@types/nodemailer": "^8.0.2",
     "@types/pg": "^8.15.0",
     "tsup": "^8.5.0",
-    "tsx": "^4.20.0",
+    "tsx": "^4.23.16",
     "xml-crypto": "^6.3.2"
   }
 }
